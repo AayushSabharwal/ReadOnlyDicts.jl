@@ -9,7 +9,7 @@ using SafeTestsets
         Aqua.test_all(ReadOnlyDicts)
     end
     @testset "Code linting (JET.jl)" begin
-        JET.test_package(ReadOnlyDicts; target_defined_modules = true)
+        JET.test_package(ReadOnlyDicts)
     end
     @safetestset "ReadOnlyDict tests" begin
         include("core.jl")
